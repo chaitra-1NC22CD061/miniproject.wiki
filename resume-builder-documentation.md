@@ -9,8 +9,8 @@ it is used to detect whether the entered data is correct or no,and it gives aler
 ## css 
 we used css for designing the webpage
 ![Screenshot (38)](https://github.com/user-attachments/assets/ab4aeb70-cc7d-4d98-8e95-0e0039285712)
-this is the interface of the resume .
+_this is the interface of the resume ._
 
 ![Screenshot (39)](https://github.com/user-attachments/assets/00b07cae-e001-43af-8607-a98449cc7c54)
-this will be the output that is the printed resume.
+_this will be the output that is the printed resume._
 
