@@ -4,9 +4,9 @@ we designed the **resume builder** keeping the students as the main criteria ...
 # contact details
 # email
 # skill
-#languages
-#achivements
-#intrests
-#profile
+# languages
+# achivements
+# intrests
+# profile
 and many more:
 to add the details 
